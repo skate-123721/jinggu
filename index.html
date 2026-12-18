@@ -245,7 +245,7 @@ main{position:relative;z-index:1;}
 }
 
 /* 栏目入口 */
-.entries{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+.entries{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;}
 .entry{
   position:relative;overflow:hidden;border-radius:4px;background:#132220;
   min-height:340px;display:flex;align-items:flex-end;
@@ -552,7 +552,7 @@ footer{background:#171310;color:rgba(240,232,219,.66);padding:62px 0 34px;margin
    ============================================================ */
 @media (max-width:1080px){
   .intro{gap:40px;grid-template-columns:1fr;}
-  .entries{grid-template-columns:1fr 1fr;}
+  .entries{grid-template-columns:repeat(3,1fr);}
   .entry{min-height:280px;}
   .spot,.spot.alt{grid-template-columns:1fr;}
   .spot .spot-media{order:1;min-height:300px;position:relative;}
@@ -577,6 +577,7 @@ footer{background:#171310;color:rgba(240,232,219,.66);padding:62px 0 34px;margin
   .foot-top{grid-template-columns:1fr 1fr;}
 }
 @media (max-width:760px){
+  .entries{grid-template-columns:1fr;}
   :root{--nav-h:104px;}
   .nav{background:rgba(250,246,239,.95);}
   .nav-inner{padding:9px 16px 0;gap:12px;height:auto;flex-wrap:wrap;}
@@ -636,6 +637,7 @@ footer{background:#171310;color:rgba(240,232,219,.66);padding:62px 0 34px;margin
       <a href="culture.html" data-view="culture"><span>民俗文化</span></a>
       <a href="festival.html" data-view="festival"><span>民族节日</span></a>
       <a href="food.html" data-view="food"><span>特色美食</span></a>
+      <a href="explore.html" data-view="explore"><span>景谷探店</span></a>
       <a href="guide.html" data-view="guide"><span>行前攻略</span></a>
     </nav>
     <span class="nav-mark" aria-hidden="true"><i></i><i></i></span>
@@ -719,7 +721,7 @@ footer{background:#171310;color:rgba(240,232,219,.66);padding:62px 0 34px;margin
   </div>
 
   <div class="sec">
-    <div class="split-wave"><span class="ln"></span><span>四 个 栏 目</span><span class="ln"></span></div>
+    <div class="split-wave"><span class="ln"></span><span>五 个 栏 目</span><span class="ln"></span></div>
     <div class="wrap">
       <div class="entries reveal">
         <a class="entry" href="travel.html">
@@ -758,6 +760,15 @@ footer{background:#171310;color:rgba(240,232,219,.66);padding:62px 0 34px;margin
             <span class="go">进入栏目 <span>→</span></span>
           </span>
         </a>
+        <a class="entry" href="explore.html">
+          <img src="assets/paozhu.jpg" alt="景谷清杨农家乐 酸辣泡猪脚">
+          <span class="entry-txt">
+            <span class="idx">05 / TASTE OF TOWN</span>
+            <h3>景谷探店</h3>
+            <p>清杨农家乐：半坡酸肉、腊猪脚、泡猪脚、佤味牛皮</p>
+            <span class="go">进入栏目 <span>→</span></span>
+          </span>
+        </a>
       </div>
     </div>
   </div>
@@ -791,6 +802,7 @@ footer{background:#171310;color:rgba(240,232,219,.66);padding:62px 0 34px;margin
           <li><a href="culture.html">民俗文化</a></li>
           <li><a href="festival.html">民族节日</a></li>
           <li><a href="food.html">特色美食</a></li>
+          <li><a href="explore.html">景谷探店</a></li>
           <li><a href="guide.html">行前攻略</a></li>
         </ul>
       </div>
